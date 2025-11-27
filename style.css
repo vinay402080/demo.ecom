@@ -1,0 +1,65 @@
+body {
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+}
+
+#cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 350px;
+    height: 100%;
+    background: white;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.2);
+    transition: 0.4s;
+    padding: 15px;
+    z-index: 9999;
+}
+
+#cart-sidebar.active {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.product-card {
+    transition: transform .2s, box-shadow .2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.cart-item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+
+.cart-page .cart-item-box {
+    padding: 15px;
+    border-radius: 10px;
+    background: #fff;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    display: flex;
+    gap: 15px;
+}
+
+.cart-page img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.bill-box {
+    background: white;
+    border: 1px solid #ddd;
+}
